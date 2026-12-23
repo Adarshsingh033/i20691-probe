@@ -1,6 +1,10 @@
-<html><head><title>i20691-form</title></head><body>
-<form id="i20691f" method="POST" action="https://salutt.dev.excellentwebworld.co/_ignition/execute-solution">
-<input name="solution" value="I20691NoSuchSolution">
-</form>
-<script>document.getElementById('i20691f').submit();</script>
-</body></html>
+<html><head><title>i20691-fetch</title></head><body>
+<script>
+try {
+  var x = new XMLHttpRequest();
+  x.open('POST', 'https://salutt.dev.excellentwebworld.co/_ignition/execute-solution', false);
+  x.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+  x.send('solution=I20691NoSuchSolution');
+  document.title = 'i20691 r ' + x.status + ' ' + String(x.responseText).slice(0,150).replace(/\s+/g, ' ');
+} catch (e) { document.title = 'i20691 E ' + e; }
+</script></body></html>
